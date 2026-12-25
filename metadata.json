@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Priya Sharma — Medical Portfolio",
+  "description": "A serene, single-page medical portfolio website featuring specializations, services, experience timeline, appointment request form, patient reviews, and clinic contact details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
